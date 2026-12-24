@@ -1,0 +1,20 @@
+{
+  "name": "Mundo de Desenho das Irmãs",
+  "short_name": "Desenho das Irmãs",
+  "description": "Uma aventura de desenho em giz de cera: Samanta e Chloe andam pelos lugares pintados e fazem missãozinhas de desenho juntas.",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#234d59",
+  "theme_color": "#234d59",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
